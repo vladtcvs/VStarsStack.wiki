@@ -1,8 +1,4 @@
-VStarStack
-
-# Test coverage
-
-## DataFrame
+# DataFrame
 - [ ] read
 - [ ] save
 - [ ] add channel
@@ -12,7 +8,7 @@ VStarStack
 - [ ] add params
 - [ ] add channel options
 
-## Read sources
+# Read sources
 - [ ] Nikon NEF
 - [ ] FITS
 - [ ] Jpg
@@ -22,7 +18,7 @@ VStarStack
 - [ ] Video formats
 - [ ] raw YUV video
 
-## Projections
+# Projections
 - [x] Perspective projection
 - [x] Equirectangular projection
 - [ ] Orthographic projection
