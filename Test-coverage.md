@@ -1,4 +1,5 @@
-# DataFrame
+# Library tests
+## DataFrame
 - [ ] read
 - [ ] save
 - [ ] add channel
@@ -8,7 +9,7 @@
 - [ ] add params
 - [ ] add channel options
 
-# Read sources
+## Read sources
 - [ ] Nikon NEF
 - [ ] FITS
 - [ ] Jpg
@@ -18,11 +19,34 @@
 - [ ] Video formats
 - [ ] raw YUV video
 
-# Debayer and other decoding
+## Debayer and other decoding
 - [ ] Debayer 
 - [ ] Decoding YUV422
 
-# Projections
+## Projections
 - [x] Perspective projection
 - [x] Equirectangular projection
 - [ ] Orthographic projection
+
+## Image movements
+- [ ] Sphere movements
+- [ ] Flat movements
+- [ ] Find movements from clusters
+- [ ] Select basic image
+
+## Image pre/post-processing
+- [ ] Blur
+- [ ] Borders
+- [ ] Distorsion fix
+- [ ] Normalization
+- [ ] NaN mean filter
+
+## Sky models
+- [ ] Gradient
+- [ ] Quadratic
+- [ ] Isoline
+
+## Calibration frames
+- [ ] Dark frame
+- [ ] "Normal" flat frame
+- [ ] Flat frame from multiple images with sky and stars
