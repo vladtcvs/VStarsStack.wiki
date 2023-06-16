@@ -19,6 +19,22 @@
 - [ ] Video formats
 - [ ] raw YUV video
 
+## Stars
+- [ ] Detection
+- [ ] Cut stars from image
+- [ ] Build descriptions
+- [ ] Match stars
+
+## Clusters
+- [ ] Build clusters of matched objects from math table
+
+## Merging
+- [ ] Simple add
+- [ ] Sigma-clippling sum
+
+## Planet map
+- [ ] Build planet map from image
+
 ## Debayer and other decoding
 - [ ] Debayer 
 - [ ] Decoding YUV422
