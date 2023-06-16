@@ -66,3 +66,8 @@
 - [ ] Dark frame
 - [ ] "Normal" flat frame
 - [ ] Flat frame from multiple images with sky and stars
+
+## Non-star objects
+- [ ] Disc detector (for Moon, Venus, etc)
+- [ ] Bright objects detector (planets, diffraction images, etc)
+- [ ] Surface feature detector and matcher
