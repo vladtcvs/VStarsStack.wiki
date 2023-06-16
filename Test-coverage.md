@@ -71,3 +71,9 @@
 - [ ] Disc detector (for Moon, Venus, etc)
 - [ ] Bright objects detector (planets, diffraction images, etc)
 - [ ] Surface feature detector and matcher
+
+# Tool tests
+
+- [ ] Project configuration
+- [ ] "usage" module tests
+- [ ] Reading project
