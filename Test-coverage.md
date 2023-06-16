@@ -18,6 +18,10 @@
 - [ ] Video formats
 - [ ] raw YUV video
 
+# Debayer and other decoding
+- [ ] Debayer 
+- [ ] Decoding YUV422
+
 # Projections
 - [x] Perspective projection
 - [x] Equirectangular projection
