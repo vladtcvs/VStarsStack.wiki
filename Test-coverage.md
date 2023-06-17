@@ -72,6 +72,10 @@
 - [ ] Bright objects detector (planets, diffraction images, etc)
 - [ ] Surface feature detector and matcher
 
+## Fine shift
+- [ ] Test fine shift calculation
+- [ ] Test fine shift apply
+
 # Tool tests
 
 - [ ] Project configuration
