@@ -5,7 +5,7 @@
 - [x] add channel
 - [x] remove channel
 - [x] rename channel
-- [ ] add link between channels
+- [x] add link between channels
 - [ ] add params
 - [ ] add channel options
 
