@@ -78,6 +78,6 @@
 
 # Tool tests
 
-- [ ] Project configuration
+- [x] Project configuration
 - [ ] "usage" module tests
 - [ ] Reading project
