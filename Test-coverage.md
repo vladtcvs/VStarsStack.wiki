@@ -2,9 +2,9 @@
 ## DataFrame
 - [ ] read
 - [ ] save
-- [ ] add channel
-- [ ] remove channel
-- [ ] rename channel
+- [x] add channel
+- [x] remove channel
+- [x] rename channel
 - [ ] add link between channels
 - [ ] add params
 - [ ] add channel options
