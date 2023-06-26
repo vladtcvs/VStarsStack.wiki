@@ -7,7 +7,7 @@
 - [x] rename channel
 - [x] add link between channels
 - [ ] add params
-- [ ] add channel options
+- [x] add channel options
 
 ## Read sources
 - [ ] Nikon NEF
