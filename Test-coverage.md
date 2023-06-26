@@ -22,8 +22,8 @@
 ## Stars
 - [ ] Detection
 - [ ] Cut stars from image
-- [ ] Build descriptions
-- [ ] Match stars
+- [x] Build descriptions
+- [x] Match stars
 
 ## Clusters
 - [ ] Build clusters of matched objects from math table
