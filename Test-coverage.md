@@ -6,7 +6,7 @@
 - [x] remove channel
 - [x] rename channel
 - [x] add link between channels
-- [ ] add params
+- [x] add params
 - [x] add channel options
 
 ## Read sources
