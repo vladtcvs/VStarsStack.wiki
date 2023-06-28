@@ -73,8 +73,8 @@
 - [ ] Surface feature detector and matcher
 
 ## Fine shift
-- [ ] Test fine shift calculation
-- [ ] Test fine shift apply
+- [x] Test fine shift calculation
+- [x] Test fine shift apply
 
 # Tool tests
 
