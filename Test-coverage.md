@@ -47,7 +47,7 @@
 ## Image movements
 - [x] Sphere movements
 - [x] Flat movements
-- [ ] Find movements from clusters
+- [x] Find movements from clusters
 - [ ] Select basic image
 
 ## Image pre/post-processing
