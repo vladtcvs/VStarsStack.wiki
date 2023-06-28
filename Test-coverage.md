@@ -42,11 +42,11 @@
 ## Projections
 - [x] Perspective projection
 - [x] Equirectangular projection
-- [ ] Orthographic projection
+- [x] Orthographic projection
 
 ## Image movements
-- [ ] Sphere movements
-- [ ] Flat movements
+- [x] Sphere movements
+- [x] Flat movements
 - [ ] Find movements from clusters
 - [ ] Select basic image
 
