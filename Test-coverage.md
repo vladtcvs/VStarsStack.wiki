@@ -48,7 +48,7 @@
 - [x] Sphere movements
 - [x] Flat movements
 - [x] Find movements from clusters
-- [ ] Select basic image
+- [x] Select basic image
 
 ## Image pre/post-processing
 - [ ] Blur
