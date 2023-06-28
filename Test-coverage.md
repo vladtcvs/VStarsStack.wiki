@@ -26,7 +26,7 @@
 - [x] Match stars
 
 ## Clusters
-- [ ] Build clusters of matched objects from math table
+- [x] Build clusters of matched objects from match table
 
 ## Merging
 - [ ] Simple add
