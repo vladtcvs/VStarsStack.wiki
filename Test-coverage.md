@@ -29,8 +29,9 @@
 - [x] Build clusters of matched objects from match table
 
 ## Merging
-- [ ] Simple add
-- [ ] Sigma-clippling sum
+- [x] Simple add
+- [x] Simple mean
+- [x] Kappa-Sigma sum
 
 ## Planet map
 - [ ] Build planet map from image
