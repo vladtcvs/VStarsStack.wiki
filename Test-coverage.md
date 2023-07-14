@@ -54,7 +54,7 @@
 - [ ] Blur
 - [ ] Borders
 - [ ] Distorsion fix
-- [ ] Normalization
+- [x] Normalization
 - [ ] NaN mean filter
 
 ## Sky models
