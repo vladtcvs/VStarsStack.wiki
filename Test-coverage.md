@@ -59,7 +59,7 @@
 - [ ] NaN mean filter
 
 ## Sky models
-- [ ] Gradient
+- [x] Gradient
 - [ ] Quadratic
 - [ ] Isoline
 
