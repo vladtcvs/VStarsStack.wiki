@@ -20,7 +20,7 @@
 - [ ] raw YUV video
 
 ## Stars
-- [ ] Detection
+- [x] Detection
 - [ ] Cut stars from image
 - [x] Build descriptions
 - [x] Match stars
