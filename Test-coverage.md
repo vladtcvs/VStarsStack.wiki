@@ -37,7 +37,7 @@
 - [ ] Build planet map from image
 
 ## Debayer and other decoding
-- [ ] Debayer 
+- [x] Debayer 
 - [ ] Decoding YUV422
 
 ## Projections
